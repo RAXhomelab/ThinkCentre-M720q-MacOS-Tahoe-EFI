@@ -7,6 +7,8 @@ OpenCore-EFI-Konfiguration für Lenovo ThinkCentre M720q mit Intel UHD Graphics 
 
 ---
 
+![Setup Übersicht](https://raw.githubusercontent.com/RAXhomelab/ThinkCentre-M720q-MacOS-Tahoe-EFI/refs/heads/main/Bildschirmfoto%202026-12-13%20um%2018.05.10.png)
+
 ## Meine Hardware-Übersicht
 
 | Komponente | Details |
