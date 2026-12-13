@@ -2,12 +2,13 @@
 
 
 OpenCore-EFI-Konfiguration für Lenovo ThinkCentre M720q mit Intel UHD Graphics 630
-
-> **Hinweis:** Diese EFI dient als Referenz und Ausgangspunkt. Nutze eigene SMBIOS-Seriennummern und prüfe Kexte sowie `config.plist` nach macOS- oder OpenCore-Updates.
+> [!WARNING]
+> **Eingeschränkte Weiterentwicklung:** Da Intel-CPUs bzw. Intel-Macs ab **macOS 27 Golden Gate** nicht mehr unterstützt werden, wird es für diese EFI-Konfiguration keine großen neuen Funktions-Updates mehr geben (maximal noch kleinere Anpassungen oder Kext-Updates).
 
 ---
 
 ![Setup Übersicht](https://raw.githubusercontent.com/RAXhomelab/ThinkCentre-M720q-MacOS-Tahoe-EFI/refs/heads/main/Bildschirmfoto%202026-12-13%20um%2018.05.10.png)
+> **Hinweis:** Diese EFI dient als Referenz und Ausgangspunkt. Nutze eigene SMBIOS-Seriennummern und prüfe Kexte sowie `config.plist` nach macOS- oder OpenCore-Updates.
 
 ## Meine Hardware-Übersicht
 
